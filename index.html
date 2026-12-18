@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DiagnoX – Detect Fleet Breakdowns Early</title>
+    <link rel="icon" type="image/png" href="/assets/icons/diagnox-favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Link order rule: (1) tokens.css, (2) main.css, (3) components CSS, (4) page CSS -->
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/components/typography.css" />
+    <link rel="stylesheet" href="css/components/navbar.css" />
+    <link rel="stylesheet" href="css/components/footer.css?v=4" />
+    <link rel="stylesheet" href="css/components/buttons.css?v=2" />
+    <link rel="stylesheet" href="css/components/cards.css" />
+    <link rel="stylesheet" href="css/pages/home.css?v=5" />
+</head>
+
+<body>
+
+    <!-- NAVBAR COMPONENT -->
+    <nav class="navbar-outer" id="navbar" aria-label="Primary navigation"></nav>
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">Detect Fleet Breakdowns Early. Keep Operations Running.</h1>
+            <p class="hero-sub">A connected fleet device and real-time intelligence platform<br> delivering continuous
+                mechanical visibility and proactive operational control.</p>
+            <a href="#contact" class="cta-pill hero-cta">
+                <span>Get Early Access</span>
+                <span class="arrow-circle">
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        style="transform: rotate(-45deg);">
+                        <path d="M1 7H13M13 7L7 1M13 7L7 13" stroke="#000000" stroke-width="2.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </span>
+            </a>
+        </div>
+
+        <div class="hero-alert-card">
+            <div class="alert-row">
+                <svg width="25" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    style="flex-shrink: 0;">
+                    <path d="M12 2L1 21H23L12 2Z" fill="#D32F2F" />
+                    <rect x="11" y="8" width="2" height="6" fill="white" />
+                    <circle cx="12" cy="17" r="1.5" fill="white" />
+                </svg>
+                <span>DPF Clogging Detected</span>
+            </div>
+            <p>Backpressure rising over the last 280 km.<br />Regeneration recommended within 24 hours.</p>
+        </div>
+    </section>
+
+    <!-- SOLUTIONS -->
+    <section class="solutions reveal" id="solutions">
+        <div class="section-heading">
+            <h2>
+                <span class="grad-text">Predict Breakdowns.</span><br />
+                Gain Complete Fleet Visibility.
+            </h2>
+            <p>DiagnoX combines predictive vehicle intelligence with real-time fleet visibility to prevent failures
+                before they disrupt operations.</p>
+        </div>
+
+        <solution-cards></solution-cards>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="hiw" id="how-it-works">
+        <div class="hiw-wrap reveal">
+            <div class="hiw-head">
+                <h2>Powered by real-time ECU signals from the vehicle's core systems.</h2>
+                <p class="sub1">Here's how DiagnoX works.</p>
+                <p class="sub2">From raw vehicle signals to actionable fleet intelligence in three steps.</p>
+            </div>
+
+            <div class="hiw-steps">
+                <div class="hiw-step reveal">
+                    <img src="assets/images/s1-copy.png" alt="Step 1 – Connect device" />
+                    <div class="hiw-step-txt">
+                        <h3>Connect the DiagnoX Device</h3>
+                        <p>A plug-and-play fleet device connects directly to the vehicle's ECU to capture real-time
+                            operational signals.</p>
+                    </div>
+                </div>
+                <div class="hiw-step reveal">
+                    <img src="assets/images/s2-copy.png" alt="Step 2 – Analyze signals" />
+                    <div class="hiw-step-txt">
+                        <h3>Analyze Vehicle Signals</h3>
+                        <p>ECU data is securely transmitted to the cloud where signal patterns are analyzed to detect
+                            early mechanical risks.</p>
+                    </div>
+                </div>
+                <div class="hiw-step reveal">
+                    <img src="assets/images/s3-copy.png" alt="Step 3 – Receive alerts" />
+                    <div class="hiw-step-txt">
+                        <h3>Receive Predictive Alerts</h3>
+                        <p>Operations teams receive actionable alerts and insights, enabling maintenance before failures
+                            disrupt operations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trust capsule -->
+        <div class="trust-capsule reveal">
+            <p>Works across multi-OEM fleets and continuously monitors critical vehicle systems in real time.</p>
+        </div>
+
+        <!-- Operational Impact Heading for Mobile -->
+        <h2 class="oi-mobile-title reveal">
+            Reduce Vehicle Immobilisation.<br />
+            Gain Full Transparency Over<br />
+            Workshop Repairs.
+        </h2>
+
+        <!-- Operational Impact -->
+        <div class="oi-wrap reveal">
+            <img class="oi-bg" src="assets/images/oi-copy.png" alt="Operational Impact" />
+            <div class="oi-gradient"></div>
+            <div class="oi-title">
+                Reduce Vehicle Immobilisation.<br />
+                Gain Full Transparency Over<br />Workshop Repairs.
+            </div>
+            <p class="oi-caption">DiagnoX detects developing faults early so maintenance can be planned before vehicles
+                are immobilised on the road. Diagnostic insights help teams understand issues before sending trucks to
+                workshops.</p>
+        </div>
+    </section>
+
+    <!-- INDUSTRIES -->
+    <section class="industries reveal" id="industries">
+        <div class="who-for">
+            <h2>Built for Fleets<br /> That Can't Afford Downtime</h2>
+            <a href="pages/industries.html" class="pill-btn">
+                View Supported Industries
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    style="transition: transform 0.2s;">
+                    <path d="M1.5 7H12.5M12.5 7L8 2.5M12.5 7L8 11.5" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- BLOGS -->
+    <section class="blogs reveal" id="blogs">
+        <h2>Fleet Intelligence Insights</h2>
+        <div class="blog-row">
+            <a href="pages/blog1.html" style="text-decoration: none; cursor: pointer;">
+                <div class="blog-card">
+                    <img class="bimg" src="assets/images/insights1.png" alt="Blog 1" />
+                    <svg class="btag" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="20" fill="#0D0D0D" />
+                        <path d="M14 26L26 14M26 14H16M26 14V24" stroke="white" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                    <div class="blog-caption">
+                        <p>BS6 Vehicles Are Sensor Driven and Maintenance Cannot Be Reactive</p>
+                    </div>
+                </div>
+            </a>
+            <a href="pages/blog2.html" style="text-decoration: none; cursor: pointer;">
+                <div class="blog-card">
+                    <img class="bimg" src="assets/images/insights2.png" alt="India's Climate" />
+                    <svg class="btag" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="20" fill="#0D0D0D" />
+                        <path d="M14 26L26 14M26 14H16M26 14V24" stroke="white" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                    <div class="blog-caption">
+                        <p>India's Climate and Roads Demand Health-Based Fleet Maintenance</p>
+                    </div>
+                </div>
+            </a>
+            <a href="pages/blog3.html" style="text-decoration: none; cursor: pointer;">
+                <div class="blog-card">
+                    <img class="bimg" src="assets/images/insights3.png" alt="Mechanic Diagnosing" />
+                    <svg class="btag" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="20" fill="#0D0D0D" />
+                        <path d="M14 26L26 14M26 14H16M26 14V24" stroke="white" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                    <div class="blog-caption">
+                        <p>Geofencing and Smart Alerts Bring Real Control to Fleet Operations</p>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+     TRUST CTA
+    ══════════════════════════════════════ -->
+    <section class="trust-cta reveal">
+        <p>A unified platform for predictive vehicle health and fleet operations built for Indian fleets and compatible
+            across OEMs.</p>
+        <a href="#contact">
+            Get Early Access
+            <span class="arrow-circle">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    style="transform: rotate(-45deg);">
+                    <path d="M1 7H13M13 7L7 1M13 7L7 13" stroke="#000000" stroke-width="2.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </span>
+        </a>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq reveal" id="faq">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+
+            <div class="faq-item">
+                <div class="faq-q" onclick="toggleFaq(this)">
+                    <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                    </svg>
+                    <span class="faq-q-txt">How difficult is it to install the DiagnoX device?</span>
+                    <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        <p>Installation is simple and plug-and-play. The device connects directly to the vehicle's
+                            OBD/ECU port and is ready to use within minutes — no specialist technician needed.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-q" onclick="toggleFaq(this)">
+                    <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                    </svg>
+                    <span class="faq-q-txt">Do I need to replace my existing fleet tracking system?</span>
+                    <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        <p>No. DiagnoX is designed to complement your existing fleet management or GPS tracking tools.
+                            It adds a predictive intelligence layer without disrupting current operations.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-q" onclick="toggleFaq(this)">
+                    <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                    </svg>
+                    <span class="faq-q-txt">Is vehicle data secure?</span>
+                    <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        <p>Yes. All data transmitted from the device is encrypted end-to-end. We comply with
+                            industry-standard security protocols and ensure no raw ECU data is stored beyond what is
+                            needed for diagnostics.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-q" onclick="toggleFaq(this)">
+                    <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                    </svg>
+                    <span class="faq-q-txt">Will drivers need special training?</span>
+                    <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        <p>No driver training is required. The device operates passively in the background. Only fleet
+                            managers and operations teams interact with the DiagnoX dashboard to review alerts and
+                            insights.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-q" onclick="toggleFaq(this)">
+                    <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                    </svg>
+                    <span class="faq-q-txt">Can DiagnoX work with mixed fleets?</span>
+                    <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        <p>Absolutely. DiagnoX is built for multi-OEM environments. Whether your fleet runs Tata, Ashok
+                            Leyland, Mahindra, BharatBenz, or other makes, the device reads standard ECU protocols
+                            across brands.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER COMPONENT -->
+    <div id="footer"></div>
+
+    <!-- SCRIPTS -->
+    <script src="js/main.js?v=5" defer></script>
+    <script src="js/components/solution-cards.js" defer></script>
+</body>
+
+</html>

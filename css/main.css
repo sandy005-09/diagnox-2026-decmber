@@ -1,0 +1,82 @@
+/* Component: Main Global Styles | /css/main.css */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: var(--space-1); /* reset defaults, handled by margin: 0 per selector */
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-primary);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-primary);
+  overflow-x: hidden;
+  min-width: 320px;
+}
+
+/* Prevent images and media from overflowing their containers */
+img,
+video,
+iframe {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--space-8);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  transition: var(--transition-slow);
+}
+
+ul {
+  list-style: none;
+}
+
+
+
+/* Utilities for visibility / transitions */
+.reveal {
+  opacity: var(--z-base);
+  transform: translateY(28px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animate-ready {
+  opacity: var(--z-base);
+  transform: translateY(40px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.animate-active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px;
+  }
+}
+

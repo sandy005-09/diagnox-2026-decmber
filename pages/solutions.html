@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DiagnoX – Solutions</title>
+  <link rel="icon" type="image/png" href="/assets/icons/diagnox-favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Link order rule: (1) tokens.css, (2) main.css, (3) components CSS, (4) page CSS -->
+  <link rel="stylesheet" href="../css/tokens.css?v=3" />
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="stylesheet" href="../css/components/typography.css" />
+  <link rel="stylesheet" href="../css/components/navbar.css" />
+  <link rel="stylesheet" href="../css/components/footer.css?v=4" />
+  <link rel="stylesheet" href="../css/components/buttons.css" />
+  <link rel="stylesheet" href="../css/components/cards.css" />
+  <link rel="stylesheet" href="../css/pages/solutions.css?v=8" />
+</head>
+
+<body>
+
+  <!-- NAVBAR COMPONENT -->
+  <nav class="navbar-outer" id="navbar" aria-label="Primary navigation"></nav>
+
+  <!-- HERO TEXT -->
+  <section class="hero-text">
+    <h1>Predict Breakdowns.<br>Gain Complete Fleet Visibility.</h1>
+    <p>DiagnoX combines predictive vehicle intelligence with real-time fleet visibility to prevent failures before they disrupt operations.</p>
+  </section>
+
+  <!-- SOLUTIONS CONTAINER -->
+  <section class="solutions reveal" id="solutions">
+    <solution-cards></solution-cards>
+  </section>
+
+  <!-- SECTION 1: Predictive Vehicle Intelligence -->
+  <div class="sec" id="predictive-intelligence">
+    <div class="sec-hd">
+      <h2>Predictive Vehicle Intelligence</h2>
+      <p>DiagnoX's predictive maintenance layer sits at the core of what we do — continuously reading vehicle data to catch problems before they become breakdowns.</p>
+    </div>
+
+    <div class="tabs-row">
+      <div class="tabs" id="t1">
+        <button class="tab on" onclick="sw('t1','a1',this)">Predictive Maintenance Alerts</button>
+        <button class="tab" onclick="sw('t1','b1',this)">Vehicle Health Monitoring</button>
+        <button class="tab" onclick="sw('t1','c1',this)">Driver Behaviour Monitoring</button>
+      </div>
+    </div>
+
+    <!-- MOBILE-ONLY TAB NAVIGATION -->
+    <div class="tabs-wrapper-mobile">
+      <div class="tabs-mobile">
+        <button class="tab-arrow-mobile prev" onclick="cycleMobileSolTab('t1', -1)" aria-label="Previous Solution">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <span class="tab-title-mobile" id="mobile-active-t1-title">Predictive Maintenance Alerts</span>
+        <button class="tab-arrow-mobile next" onclick="cycleMobileSolTab('t1', 1)" aria-label="Next Solution">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="panels">
+
+      <!-- A1: Predictive Maintenance Alerts -->
+      <div class="panel on" id="a1">
+        <div class="pi">
+          <img src="../assets/images/predictive-maintenance-alerts.png" alt="Mechanic performing vehicle maintenance" onerror="this.parentElement.style.background='linear-gradient(160deg,#b8b0a8,#8a8078)';this.remove()">
+
+        </div>
+        <div class="pt">
+          <h3>Predictive Maintenance Alerts</h3>
+          <p>Reduce downtime by fixing issues before they happen. Our ML-driven predictive maintenance analyzes engine data to identify wear patterns and potential mechanical failures in real-time. By staying ahead of repairs, you extend vehicle lifespan, ensure driver safety, and drastically lower long-term maintenance costs for your entire fleet.</p>
+          <div class="e-box">
+            <h4>What This Enables</h4>
+            <ul class="e-list">
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>AI Fault Prediction:</strong> <em>Detects failure patterns weeks in advance.</em></span>
+              </li>
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Maintenance Scheduling:</strong> <em>Auto-generates service reminders and work orders.</em></span>
+              </li>
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Parts Forecasting:</strong> <em>Predicts component needs to avoid supply delays.</em></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- B1: Vehicle Health Monitoring -->
+      <div class="panel" id="b1">
+        <div class="pi">
+          <img src="../assets/images/vehicle-health-monitoring.png" alt="Truck cabin dashboard with phone mounted" onerror="this.parentElement.style.background='linear-gradient(160deg,#c0bab4,#9a9490)';this.remove()">
+
+        </div>
+        <div class="pt">
+          <h3>Vehicle Health Monitoring</h3>
+          <p>Gain a 360-degree view of your assets with constant health monitoring. We track critical engine parameters, cooling systems, and battery health to provide a live diagnostic dashboard. This deep transparency allows fleet managers to maintain peak performance and ensure every "DiagnoX Powered" vehicle remains in top-tier operational condition.</p>
+          <div class="e-box">
+            <h4>What This Enables</h4>
+            <ul class="e-list">
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Instant DTC Decoding:</strong> <em>Translates engine codes into clear actions.</em></span>
+              </li>
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Real-time Vital Tracking:</strong> <em>Monitors temperature, fluids, and battery health.</em></span>
+              </li>
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Digital Health Vault:</strong> <em>Stores comprehensive historical performance records.</em></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- C1: Driver Behaviour Monitoring -->
+      <div class="panel" id="c1">
+        <div class="pi">
+          <img src="../assets/images/driver.png" alt="Driver Behaviour Monitoring dashboard" onerror="this.parentElement.style.background='linear-gradient(160deg,#b8c4cc,#8898a4)';this.remove()">
+
+        </div>
+        <div class="pt">
+          <h3>Driver Behaviour Monitoring</h3>
+          <p>Improve safety and reduce costs by understanding exactly how your drivers operate on the road. Our system scores every trip based on acceleration, braking, cornering, and speed compliance — giving fleet managers actionable insights to coach drivers and meaningfully reduce accident risk across the entire fleet.</p>
+          <div class="e-box">
+            <h4>What This Enables</h4>
+            <ul class="e-list">
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Trip Scoring:</strong> <em>Rates every journey on key safety metrics.</em></span>
+              </li>
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Harsh Event Detection:</strong> <em>Flags hard braking, acceleration, and cornering.</em></span>
+              </li>
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Driver Leaderboard:</strong> <em>Encourages safe driving through rankings and rewards.</em></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /panels -->
+  </div><!-- /sec 1 -->
+
+  <!-- SECTION 2: Fleet Operations Intelligence -->
+  <div class="sec" id="operations-intelligence">
+    <div class="sec-hd">
+      <h2>Fleet Operations Intelligence</h2>
+      <p>Beyond vehicle health, DiagnoX gives your operations team complete visibility and control over how your fleet moves, where it goes, and what it consumes every single day.</p>
+    </div>
+
+    <div class="tabs1-row">
+      <div class="tabs1" id="t2">
+        <button class="tab1 on" onclick="sw('t2','a2',this)">Fleet Management</button>
+        <button class="tab1" onclick="sw('t2','b2',this)">GPS Location Tracking</button>
+        <button class="tab1" onclick="sw('t2','c2',this)">Fuel Monitoring</button>
+        <button class="tab1" onclick="sw('t2','d2',this)">Geo Fencing</button>
+        <button class="tab1" onclick="sw('t2','e2',this)">Trip Management System</button>
+      </div>
+    </div>
+
+    <!-- MOBILE-ONLY TAB NAVIGATION -->
+    <div class="tabs1-wrapper-mobile">
+      <div class="tabs-mobile">
+        <button class="tab-arrow-mobile prev" onclick="cycleMobileSolTab('t2', -1)" aria-label="Previous Solution">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <span class="tab-title-mobile" id="mobile-active-t2-title">Fleet Management</span>
+        <button class="tab-arrow-mobile next" onclick="cycleMobileSolTab('t2', 1)" aria-label="Next Solution">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="panels1">
+
+      <!-- A2: Fleet Management -->
+      <div class="panel1 on" id="a2">
+        <div class="pi1">
+          <img src="../assets/images/fleet-management.png" alt="Fleet operations manager at hub" onerror="this.parentElement.style.background='linear-gradient(160deg,#ccc8c0,#a0a098)';this.remove()">
+
+        </div>
+        <div class="pt1">
+          <h3>Fleet Management</h3>
+          <p>Streamline your entire operation with a centralized management hub. From heavy construction vehicles to public transport, our platform integrates all your data into one intuitive interface. Optimize asset allocation, track compliance, and manage costs effectively, ensuring your business remains scalable and profitable in a competitive logistics landscape.</p>
+          <div class="e-box">
+            <h4>What This Enables</h4>
+            <ul class="e-list">
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Centralized Dashboard:</strong> <em>All assets and data unified in one place.</em></span>
+              </li>
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Compliance Tracking:</strong> <em>Automates regulatory checks and documentation.</em></span>
+              </li>
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Asset Utilization Reports:</strong> <em>Identifies idle vehicles and maximizes ROI.</em></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- B2: GPS Location Tracking -->
+      <div class="panel1" id="b2">
+        <div class="pi1">
+          <img src="../assets/images/gps-location.png" alt="Delivery van on highway with GPS tracking" onerror="this.parentElement.style.background='linear-gradient(160deg,#c0c8b4,#909880)';this.remove()">
+
+        </div>
+        <div class="pt1">
+          <h3>GPS Location Tracking</h3>
+          <p>Never lose sight of your assets with high-precision GPS tracking. Our real-time location data provides total visibility into your fleet's movement, helping you optimize routing and improve arrival time accuracy. Whether managing cold chain or construction, you can monitor live progress and respond instantly to route deviations.</p>
+          <div class="e-box">
+            <h4>What This Enables</h4>
+            <ul class="e-list">
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Precision Live Tracking:</strong> <em>Real-time visibility of every asset.</em></span>
+              </li>
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Route Playback:</strong> <em>Audits past trips for efficiency leaks.</em></span>
+              </li>
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Live Traffic Routing:</strong> <em>Dynamically adjusts ETAs based on congestion.</em></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- C2: Fuel Monitoring -->
+      <div class="panel1" id="c2">
+        <div class="pi1">
+          <img src="../assets/images/fuel-monitoring.png" alt="Fleet worker at fuel station holding phone" onerror="this.parentElement.style.background='linear-gradient(160deg,#c4c0b0,#a0988c)';this.remove()">
+
+        </div>
+        <div class="pt1">
+          <h3>Fuel Monitoring</h3>
+          <p>Fuel is one of the highest fleet expenses. Our monitoring system tracks consumption rates, identifies fuel theft, and highlights inefficient driving patterns. By correlating fuel usage with distance and load, DiagnoX provides the transparency needed to cut costs and improve the overall sustainability of your fleet operations.</p>
+          <div class="e-box">
+            <h4>What This Enables</h4>
+            <ul class="e-list">
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Anti-Theft Detection:</strong> <em>Instant alerts for sudden fuel level drops.</em></span>
+              </li>
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Consumption Benchmarking:</strong> <em>Ranks vehicle efficiency across the fleet.</em></span>
+              </li>
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Emissions Reporting:</strong> <em>Tracks carbon footprint for ESG compliance.</em></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- D2: Geo Fencing -->
+      <div class="panel1" id="d2">
+        <div class="pi1">
+          <img src="../assets/images/geo-fencing.png" alt="Truck at construction site with geo-fence zone" onerror="this.parentElement.style.background='linear-gradient(160deg,#b8c0b0,#8c9880)';this.remove()">
+
+        </div>
+        <div class="pt1">
+          <h3>Geo Fencing</h3>
+          <p>Secure your assets and automate site management with intelligent geo-fencing. Set virtual boundaries for job sites, warehouses, or restricted zones and receive instant alerts when a vehicle enters or exits. This feature is vital for preventing theft, ensuring route compliance, and managing time-on-site for construction and logistics.</p>
+          <div class="e-box">
+            <h4>What This Enables</h4>
+            <ul class="e-list">
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Dynamic Virtual Zones:</strong> <em>Easy setup for site-specific boundaries.</em></span>
+              </li>
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Boundary Breach Alerts:</strong> <em>Notifies unauthorized vehicle movement.</em></span>
+              </li>
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Auto-Entry Logging:</strong> <em>Tracks exact time-on-site for every asset.</em></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- E2: Trip Management System -->
+      <div class="panel1" id="e2">
+        <div class="pi1">
+          <img src="../assets/images/trip-management-system.png" alt="Logistics manager with tablet at truck yard" onerror="this.parentElement.style.background='linear-gradient(160deg,#c0bcb4,#90908c)';this.remove()">
+
+        </div>
+        <div class="pt1">
+          <h3>Trip Management System</h3>
+          <p>Optimize every journey with a powerful trip management engine. Plan routes, assign drivers, and monitor trip progress from start to finish. Our system ensures that deliveries and transit routes are executed with maximum efficiency, reducing mileage and ensuring that every asset is utilized to its full potential.</p>
+          <div class="e-box">
+            <h4>What This Enables</h4>
+            <ul class="e-list">
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Intelligent Dispatch:</strong> <em>Matches the right vehicle to every job.</em></span>
+              </li>
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Optimized Routing:</strong> <em>Shortens distances and reduces fuel burn.</em></span>
+              </li>
+              <li>
+                <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+                </svg>
+                <span><strong>Digital Delivery Proof:</strong> <em>Streamlines billing with automated trip completion.</em></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /panels1 -->
+  </div><!-- /sec 2 -->
+
+  <!-- FOOTER COMPONENT -->
+  <div id="footer"></div>
+
+  <!-- SCRIPTS -->
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/components/solution-cards.js" defer></script>
+  <script src="../js/pages/solutions.js" defer></script>
+</body>
+
+</html>

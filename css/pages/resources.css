@@ -1,0 +1,350 @@
+/* Page: Resources | /css/pages/resources.css */
+
+:root {
+  --color-bg-container: #f2f2f2;
+}
+
+/* ── ARTICLE BANNER ── */
+bl {
+  display: block;
+  margin-top: 160px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 clamp(16px, 8vw, 160px);
+  max-width: 900px;
+  font-family: var(--font-secondary, 'Sora', sans-serif);
+  font-weight: 700;
+  font-size: clamp(32px, 4.5vw, 56px);
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  color: var(--color-black, #0d0d0d);
+  text-align: center;
+}
+
+feature img {
+  display: block;
+  width: min(100%, 1000px);
+  height: auto;
+  opacity: 1;
+  margin: 100px auto 0;
+}
+
+.prog {
+  position: relative;
+  padding-left: clamp(16px, 11.1vw, 160px);
+  padding-right: clamp(16px, 11.1vw, 160px);
+  padding-top: 84px;
+}
+
+p1 {
+  gap: 84px;
+  position: inline-block;
+  padding-left: 0;
+  top: 84px;
+}
+
+/* Recommendation blogs grid layout on resources/blog pages */
+.features {
+  /* Fixed 160px margins caused overflow on viewports < ~700px.
+     clamp() keeps generous margins on large screens, shrinks safely on mobile. */
+  width: calc(100% - clamp(32px, 11.1vw, 320px) * 2);
+  max-width: 1180px;
+  height: 504px;
+  border-radius: 12px;
+  background-color: var(--color-bg-container, #f2f2f2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: clamp(16px, 11.1vw, 160px);
+  margin-right: clamp(16px, 11.1vw, 160px);
+  margin-top: 84px;
+  margin-bottom: 120px;
+  box-sizing: border-box;
+}
+
+.features-container {
+  width: 100%;
+  max-width: 1312px;
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  align-items: center;
+}
+
+
+@media (max-width: 1024px) {
+  bl {
+    margin-top: 130px;
+    font-size: clamp(28px, 5vw, 44px);
+    letter-spacing: -1px;
+  }
+
+  feature img {
+    margin-top: 60px;
+    width: calc(100% - 80px);
+  }
+
+  .prog {
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 48px;
+  }
+
+  p1 {
+    font-size: var(--text-base);
+    line-height: var(--leading-relaxed);
+  }
+
+  .features {
+    width: calc(100% - 80px);
+    margin-left: 40px;
+    margin-right: 40px;
+    margin-top: 60px;
+    margin-bottom: 80px;
+    padding: 40px 24px;
+    height: auto;
+  }
+
+  .features-container {
+    flex-direction: column;
+    gap: 32px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  bl {
+    margin-top: 100px;
+    font-size: 28px;
+    line-height: 1.2;
+    letter-spacing: -0.8px;
+  }
+
+  feature img {
+    margin-top: 40px;
+    width: calc(100% - 32px);
+  }
+
+  .prog {
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 28px;
+  }
+
+  p1 {
+    font-size: var(--text-base);
+    line-height: var(--leading-relaxed);
+  }
+
+  .features {
+    width: calc(100% - 32px);
+    margin-left: 16px;
+    margin-right: 16px;
+    margin-top: 40px;
+    margin-bottom: 60px;
+    padding: 20px 14px;
+    height: auto;
+  }
+
+  /* Override the column stacking from the 1024px breakpoint —
+     keep cards in a horizontal row at 768px */
+  .features-container {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .features-container>a {
+    flex: 1 1 0;
+    min-width: 0;
+    display: block;
+  }
+
+  .features-container .blog-card {
+    width: 100%;
+    height: 280px;
+  }
+}
+
+@media (max-width: 767px) {
+  bl {
+    margin-top: 90px;
+    font-size: 26px;
+    line-height: 1.25;
+    letter-spacing: -0.6px;
+    padding: 0 20px;
+  }
+
+  feature img {
+    margin-top: 40px;
+    width: calc(100% - 32px);
+  }
+
+  .prog {
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 28px;
+  }
+
+  p1 {
+    font-size: var(--text-base);
+    line-height: var(--leading-relaxed);
+  }
+
+  .features {
+    width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding: 40px 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Keep cards in a horizontal row at 767px as well */
+  .features-container {
+    display: flex !important;
+    flex-direction: row !important;
+    overflow-x: auto !important;
+    scroll-snap-type: x mandatory !important;
+    scroll-padding-left: 16px !important;
+    gap: 16px !important;
+    padding: 0 16px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    top: 0 !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .features-container::-webkit-scrollbar {
+    display: none;
+  }
+
+  .features-container>a {
+    flex: 0 0 auto !important;
+    width: 178px !important;
+    height: 230px !important;
+    scroll-snap-align: start !important;
+    display: block !important;
+  }
+
+  .features-container .blog-card {
+    width: 178px !important;
+    height: 230px !important;
+  }
+}
+
+/* ══════════════════════════════════════
+   TABLET BREAKPOINT: RESOURCES PAGE (768px - 1024px)
+   ══════════════════════════════════════ */
+@media (min-width: 768px) and (max-width: 1024px) {
+  bl {
+    margin-top: 140px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+    font-size: clamp(2.2rem, 4.8vw, 3.2rem) !important;
+    line-height: 1.25 !important;
+    display: block !important;
+    text-align: left !important;
+    max-width: 720px !important;
+  }
+
+  bl br {
+    display: none !important;
+  }
+
+  feature img {
+    margin-top: 40px !important;
+    width: calc(100% - 48px) !important;
+    max-width: 800px !important;
+    aspect-ratio: 16 / 9 !important;
+    height: auto !important;
+    object-fit: cover !important;
+    border-radius: var(--radius-lg) !important;
+  }
+
+  .prog {
+    padding: 40px 24px !important;
+  }
+
+  p1 {
+    font-size: 14px !important;
+    /* Minimum font size restriction */
+    line-height: 1.55 !important;
+  }
+
+  .features {
+    width: calc(100% - 48px) !important;
+    max-width: 1080px !important;
+    margin: 40px auto 60px !important;
+    padding: 32px 24px !important;
+    height: auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  /* 3-column recommendation blogs grid */
+  .features-container {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: clamp(1rem, 2vw, 1.5rem) !important;
+    width: 100% !important;
+    align-items: stretch !important;
+    justify-content: center !important;
+    top: 0 !important;
+    padding: 0 !important;
+  }
+
+  .features-container>a {
+    width: 100% !important;
+    flex: unset !important;
+    display: block !important;
+  }
+
+  .features-container .blog-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 10 / 13 !important;
+  }
+
+  .blog-caption {
+    width: 354px;
+    height: 80px;
+    padding-top: 20px;
+    padding-right: 24px;
+    padding-bottom: 20px;
+    padding-left: 24px;
+  }
+
+  .blog-caption a {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    font-family: var(--font-primary);
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: -0.03em;
+  }
+
+  /* Display only the other two unused images on the resources/blog pages for tablet */
+  .resources-page .features-container,
+  .blog1-page .features-container,
+  .blog2-page .features-container,
+  .blog3-page .features-container {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+  .resources-page .features-container>a:first-child,
+  .blog1-page .features-container>a:first-child,
+  .blog2-page .features-container>a:nth-child(2),
+  .blog3-page .features-container>a:nth-child(3) {
+    display: none !important;
+  }
+}

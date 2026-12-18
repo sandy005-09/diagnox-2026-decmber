@@ -1,0 +1,190 @@
+/* Component: Buttons | /css/components/buttons.css */
+
+/* Standardized CTA Pill (Figma Design) */
+.cta-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px 6px 16px;
+  border-radius: var(--radius-7xl);
+  background: var(--color-accent);
+  box-shadow: var(--shadow-sm);
+  font-family: var(--font-primary);
+  font-size: var(--text-base);
+  font-weight: var(--weight-semibold);
+  color: var(--color-white) !important;
+  letter-spacing: -0.48px;
+  line-height: var(--text-lg);
+  transition: opacity 0.2s, transform 0.2s;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+.cta-pill:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.cta-pill .arrow-circle {
+  width: 32px;
+  height: 32px;
+  background-color: var(--color-white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.cta-pill svg {
+  width: 14px;
+  height: 14px;
+}
+
+.btn-outline {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: var(--color-white);
+  background: transparent;
+  backdrop-filter: blur(5px);
+}
+
+.btn-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.5);
+  color: var(--color-white);
+}
+
+.btn-large {
+  padding: 1.1rem 2.8rem;
+  font-size: 1.15rem;
+  border-radius: var(--radius-9xl);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  letter-spacing: -0.01em;
+}
+
+.btn-icon {
+  width: 24px;
+  height: 24px;
+  background: var(--color-white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+}
+
+.btn-outline.dark-outline {
+  border-color: var(--color-black);
+  color: var(--color-black);
+}
+
+.btn-outline.dark-outline:hover {
+  background: var(--color-black);
+  color: var(--color-white);
+}
+
+.btn-circular-cta {
+  width: 160px;
+  height: 160px;
+  background: var(--color-black);
+  color: var(--color-white);
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: var(--weight-bold);
+  font-size: 1.1rem;
+  transition: var(--transition-slow);
+  cursor: pointer;
+  border: none;
+  line-height: 1.3;
+  padding: 2rem;
+}
+
+.btn-circular-cta:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--color-grey-900);
+  border-radius: var(--radius-7xl);
+  padding: 10px 32px;
+  font-size: var(--text-base);
+  font-weight: var(--weight-semibold);
+  color: var(--color-grey-900);
+  letter-spacing: -0.48px;
+  line-height: var(--text-lg);
+  transition: background 0.2s, color 0.2s;
+}
+
+.pill-btn:hover {
+  background: var(--color-grey-900);
+  color: var(--color-white);
+}
+
+.pill-btn:hover img {
+  filter: invert(1);
+}
+
+.pill-btn img {
+  width: 14px;
+  height: 14px;
+  transform: rotate(90deg);
+  flex-shrink: 0;
+}
+
+.sol-btn {
+  border: 1px solid var(--color-black);
+  border-radius: var(--radius-7xl);
+  padding: 10px 28px 10px 36px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: var(--shadow-lg);
+  transition: background 0.2s, color 0.2s;
+  color: var(--color-grey-900);
+}
+
+.sol-btn:hover {
+  background: var(--color-grey-900);
+}
+
+.sol-btn:hover .sol-btn-lbl {
+  color: var(--color-white);
+}
+
+.sol-btn-lbl {
+  font-size: var(--text-base);
+  font-weight: var(--weight-semibold);
+  color: var(--color-grey-900);
+  letter-spacing: -0.48px;
+  line-height: var(--text-lg);
+  white-space: nowrap;
+}
+
+.sol-btn-arrow {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.sol-btn:hover .sol-btn-arrow {
+  transform: translate(2px, -2px);
+}
+
+.sol-btn:hover .sol-btn-arrow path {
+  stroke: var(--color-white);
+}

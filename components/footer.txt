@@ -1,0 +1,85 @@
+<!-- COMPONENT: footer.html — injected via JS fetch -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-main-content">
+      <div class="footer-left">
+        <a href="/index.html" class="footer-logo-link">
+          <img src="/assets/images/light-logo-diagnox.png" alt="DiagnoX Logo" class="footer-brand-logo">
+        </a>
+        <div class="footer-nav-grid">
+          <div class="footer-nav-col">
+            <h4>Solutions</h4>
+            <ul>
+              <li><a href="/pages/solutions.html#a1">Predictive Maintenance Alerts</a></li>
+              <li><a href="/pages/solutions.html#b1">Vehicle Health Monitoring</a></li>
+              <li><a href="/pages/solutions.html#c1">Driver Behaviour Monitoring</a></li>
+              <li><a href="/pages/solutions.html#a2">Fleet Management</a></li>
+              <li><a href="/pages/solutions.html#b2">GPS Location Tracking</a></li>
+              <li><a href="/pages/solutions.html#c2">Fuel Monitoring</a></li>
+              <li><a href="/pages/solutions.html#d2">Geo Fencing</a></li>
+              <li><a href="/pages/solutions.html#e2">Trip Management System</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav-col">
+            <h4>Industries</h4>
+            <ul>
+              <li><a href="/pages/industries.html#trucking">Trucking &amp; Logistics</a></li>
+              <li><a href="/pages/industries.html#coldchain">Cold Chain</a></li>
+              <li><a href="/pages/industries.html#passenger">Passenger Transport</a></li>
+              <li><a href="/pages/industries.html#construction">Construction Fleet</a></li>
+              <li><a href="/pages/industries.html#rental">Rental Fleet</a></li>
+            </ul>
+            <div class="extra-links">
+              <a href="/pages/resources.html" class="footer-heading-link">Resources</a>
+              <a href="/pages/company.html" class="footer-heading-link">Company</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-social-row">
+          <a href="https://www.linkedin.com/company/diagnox-technologies/posts/?feedView=all" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a href="https://x.com/DiagnoXtech" target="_blank" rel="noopener noreferrer" aria-label="X">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/diagnox.tech/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-right" id="contact">
+        <div class="footer-form-card">
+          <h3>Get Early Access</h3>
+          <div class="form-fields">
+            <div class="field-group">
+              <label for="footer-email">Email address</label>
+              <input type="email" id="footer-email" placeholder="fleetmanager@example.com">
+            </div>
+            <div class="field-group">
+              <label for="footer-msg">Your message</label>
+              <textarea id="footer-msg" placeholder="Enter your question or message"></textarea>
+            </div>
+            <button class="submit-btn" type="button">Contact Us</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom-row">
+      <p class="footer-copyright">&copy; 2026 DiagnoX. All rights reserved.</p>
+      <div class="footer-legal-links">
+        <a href="/pages/terms.html">Terms &amp; Conditions</a>
+        <a href="/pages/privacy.html">Privacy Notice</a>
+      </div>
+    </div>
+  </div>
+</footer>

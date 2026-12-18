@@ -1,0 +1,37 @@
+<!-- COMPONENT: navbar.html — injected via JS fetch -->
+<div class="navbar" id="mainNav">
+  <div class="nav-logo">
+    <a href="/index.html">
+      <img src="/assets/images/light-logo-diagnox.png" alt="DiagnoX Logo" />
+    </a>
+  </div>
+  <div class="nav-links">
+    <a href="/pages/solutions.html" id="nav-link-solutions">Solutions</a>
+    <a href="/pages/industries.html" id="nav-link-industries">Industries</a>
+    <a href="/pages/resources.html" id="nav-link-resources">Resources</a>
+    <a href="/pages/company.html" id="nav-link-company">Company</a>
+  </div>
+  <div class="nav-actions">
+    <a href="#contact" class="nav-btn">
+      <span>Get Early Access</span>
+      <span class="arrow-circle">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" style="transform: rotate(-45deg);">
+          <path d="M1 7H13M13 7L7 1M13 7L7 13" stroke="#000000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </span>
+    </a>
+    <div class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</div>
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <a href="/pages/solutions.html">Solutions</a>
+  <a href="/pages/industries.html">Industries</a>
+  <a href="/pages/resources.html">Resources</a>
+  <a href="/pages/company.html">Company</a>
+  <a href="#contact" class="mobile-nav-btn">Get Early Access</a>
+</div>
+<div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>

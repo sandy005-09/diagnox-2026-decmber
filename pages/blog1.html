@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIAGNOX</title>
+    <link rel="icon" type="image/png" href="/assets/icons/diagnox-favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Sora:wght@100..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css">
+
+    <!-- Link order rule: (1) tokens.css, (2) main.css, (3) components CSS, (4) page CSS -->
+    <link rel="stylesheet" href="../css/tokens.css?v=3" />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="stylesheet" href="../css/components/typography.css" />
+    <link rel="stylesheet" href="../css/components/navbar.css" />
+    <link rel="stylesheet" href="../css/components/footer.css?v=4" />
+    <link rel="stylesheet" href="../css/components/buttons.css" />
+    <link rel="stylesheet" href="../css/components/cards.css" />
+    <link rel="stylesheet" href="../css/pages/resources.css?v=3" />
+</head>
+
+<body class="blog1-page">
+
+    <!-- NAVBAR COMPONENT -->
+    <nav class="navbar-outer" id="navbar" aria-label="Primary navigation"></nav>
+
+    <bl>
+        BS6 Vehicles Are Sensor Driven and Maintenance Cannot Be<br> Reactive
+    </bl>
+    <feature><img src="../assets/images/blog1.png" alt="BS6 Vehicles Sensor Driven"></feature>
+
+    <section class="prog">
+        <p1><br>
+            When BS6 emission norms came into effect in India in April 2020, they represented the single biggest leap in
+            commercial vehicle engine complexity the country had ever seen. Overnight, the relatively straightforward
+            BS4 diesel engine mechanical, robust, forgiving of rough maintenance habits was replaced by a significantly
+            more sophisticated system built around advanced emission control technologies. For fleet operators, this was
+            not just a regulatory change. It was a fundamental shift in what it means to maintain a commercial vehicle
+            in India, and most fleets are still catching up to what that actually requires.<br>
+            <br>
+            A BS6 diesel engine is not simply a cleaner version of what came before. It is a different kind of machine.
+            The addition of Selective Catalytic Reduction (SCR) systems, Diesel Exhaust Fluid (DEF or AdBlue) injection,
+            Diesel Particulate Filters (DPF), Exhaust Gas Recirculation (EGR) valves, and sophisticated Engine Control
+            Units managing all of it simultaneously means that the number of components that can fail and the ways in
+            which they can fail has multiplied significantly. A BS4 engine running with a partially clogged fuel
+            injector might throw a rough idle and nothing else. A BS6 engine with a failing EGR valve, a DPF approaching
+            saturation, or a malfunctioning DEF injector will trigger a cascade of fault codes, enter limp mode, and in
+            some cases derate engine power by 30 to 40 percent while the vehicle is mid-route carrying a full load. The
+            complexity that makes BS6 engines cleaner is precisely what makes them harder to maintain reactively.<br>
+            <br>
+            The DPF is where most fleet operators first encounter the true maintenance demands of BS6. This filter
+            captures particulate matter from exhaust gases and periodically burns it off through a process called
+            regeneration. Under ideal conditions consistent highway driving at appropriate speeds regeneration happens
+            automatically and the driver never notices. Under Indian fleet conditions stop-start urban traffic, frequent
+            short trips, overloading that raises exhaust temperatures unpredictably regeneration is interrupted, the
+            filter accumulates soot beyond its design threshold, and a blocked DPF becomes a ₹60,000 to ₹1.5 lakh
+            replacement. The warning signs are visible in the data stream weeks before the physical blockage becomes
+            critical rising differential pressure across the filter, interrupted regeneration cycles, subtle changes in
+            exhaust backpressure but only if someone is watching that data continuously. Scheduled servicing every
+            10,000 kilometres does not catch a DPF that is blocking between service intervals.<br>
+            <br>
+            The SCR system adds another layer of complexity. AdBlue consumption needs to match injection rates precisely
+            calibrated to exhaust temperature and NOx sensor readings. A failing NOx sensor does not just trigger a
+            warning light it corrupts the SCR system's ability to dose correctly, leading to either excess AdBlue
+            consumption or insufficient emission reduction, the latter of which can attract regulatory penalty under BS6
+            compliance checks that are becoming increasingly stringent on national highway checkpoints. Fleet operators
+            running large BS6 vehicles who are not monitoring NOx sensor health, AdBlue tank levels, and SCR system
+            performance in real time are managing a compliance risk they may not even be aware of.<br>
+            <br>
+            The EGR valve is perhaps the most maintenance-intensive component on a BS6 engine in Indian conditions. Its
+            job is to recirculate a portion of exhaust gas back into the intake to reduce combustion temperatures and
+            NOx output. In dusty, high-particulate Indian operating environments, EGR valves accumulate carbon deposits
+            faster than they do in cleaner-air markets where these systems were originally designed and tested. A
+            sticking EGR valve does not always throw an immediate hard fault it often shows up as subtle power loss,
+            slightly elevated intake temperatures, marginally richer fuel consumption, and eventually a fault code that
+            appears only under specific load conditions. By the time it is visible in a routine inspection, the valve
+            may already be affecting engine performance and fuel efficiency in ways the operator has been absorbing
+            without realising it.<br>
+            <br>
+            This is exactly the problem that predictive maintenance solves for BS6 fleets. The data that a BS6 engine
+            generates through its OBD port, its array of emission sensors, and its Engine Control Unit is vastly richer
+            than anything a BS4 engine produced. Every parameter that feeds into the emission control system leaves a
+            continuous data trail. DPF differential pressure trending over time. EGR position sensor readings under
+            varying load conditions. NOx sensor output versus expected values at given exhaust temperatures. AdBlue
+            consumption rate against distance covered. Coolant temperature behaviour during regeneration cycles. All of
+            this data tells a story about where the engine is heading, not just where it is right now but only if it is
+            being read, interpreted, and acted on intelligently.<br>
+            <br>
+            A predictive maintenance platform built for BS6 commercial vehicles does not wait for a fault code to
+            appear. It builds a baseline of normal parameter behaviour for each vehicle under its specific operating
+            conditions and watches continuously for deviations from that baseline. A DPF that is trending toward
+            blockage shows a measurable pattern in differential pressure data 200 to 400 engine hours before it becomes
+            critical. An EGR valve developing stiction shows position sensor anomalies under specific throttle and load
+            combinations long before it throws a hard fault. A degrading NOx sensor shows drift patterns against exhaust
+            temperature that are invisible to a human inspector but clear to an ML model that has seen the same pattern
+            in other vehicles before. Catching these signals early means scheduling a ₹3,000 EGR cleaning instead of a
+            ₹90,000 replacement. It means a planned workshop stop at the depot instead of a breakdown on NH48. It means
+            a fleet that is BS6-compliant not just on paper but in actual engine performance every day, on every
+            route.<br>
+            <br>
+            For Indian fleet operators, BS6 is not a one-time compliance event that happened in 2020 and is now settled.
+            It is an ongoing operational reality that demands a new approach to maintenance one built around continuous
+            data monitoring, early signal detection, and intelligent intervention. The fleets that understand this and
+            build predictive maintenance capability into their operations will run cleaner, cheaper, and more reliably
+            than those still managing BS6 vehicles the way they managed BS4 ones. The engine has moved on. Maintenance
+            practice needs to catch up.<br>
+        </p1>
+        <br>
+    </section>
+
+    <!-- RECOMMENDATION BLOGS -->
+    <section class="features reveal" id="blogs">
+        <div class="features-container">
+            <a href="blog1.html" style="text-decoration: none; cursor: pointer;">
+                <div class="blog-card">
+                    <img class="bimg" src="../assets/images/insights1.png" alt="Blog 1" />
+                    <svg class="btag" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="20" fill="#0D0D0D" />
+                        <path d="M14 26L26 14M26 14H16M26 14V24" stroke="white" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                    <div class="blog-caption">
+                        <p>BS6 Vehicles Are Sensor Driven and Maintenance Cannot Be Reactive</p>
+                    </div>
+                </div>
+            </a>
+            <a href="blog2.html" style="text-decoration: none; cursor: pointer;">
+                <div class="blog-card">
+                    <img class="bimg" src="../assets/images/insights2.png" alt="India's Climate" />
+                    <svg class="btag" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="20" fill="#0D0D0D" />
+                        <path d="M14 26L26 14M26 14H16M26 14V24" stroke="white" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                    <div class="blog-caption">
+                        <p>India's Climate and Roads Demand Health-Based Fleet Maintenance</p>
+                    </div>
+                </div>
+            </a>
+            <a href="blog3.html" style="text-decoration: none; cursor: pointer;">
+                <div class="blog-card">
+                    <img class="bimg" src="../assets/images/insights3.png" alt="Mechanic Diagnosing" />
+                    <svg class="btag" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="20" fill="#0D0D0D" />
+                        <path d="M14 26L26 14M26 14H16M26 14V24" stroke="white" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                    <div class="blog-caption">
+                        <p>Geofencing and Smart Alerts Bring Real Control to Fleet Operations</p>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER COMPONENT -->
+    <div id="footer"></div>
+
+    <!-- SCRIPTS -->
+    <script src="../js/main.js?v=5" defer></script>
+</body>
+
+</html>

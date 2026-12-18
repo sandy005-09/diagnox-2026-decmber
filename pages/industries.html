@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DiagnoX – Industries</title>
+  <link rel="icon" type="image/png" href="/assets/icons/diagnox-favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Link order rule: (1) tokens.css, (2) main.css, (3) components CSS, (4) page CSS -->
+  <link rel="stylesheet" href="../css/tokens.css?v=2" />
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="stylesheet" href="../css/components/typography.css" />
+  <link rel="stylesheet" href="../css/components/navbar.css" />
+  <link rel="stylesheet" href="../css/components/footer.css?v=4" />
+  <link rel="stylesheet" href="../css/components/buttons.css" />
+  <link rel="stylesheet" href="../css/components/cards.css" />
+  <link rel="stylesheet" href="../css/pages/industries.css?v=3" />
+</head>
+
+<body>
+
+  <!-- NAVBAR COMPONENT -->
+  <nav class="navbar-outer" id="navbar" aria-label="Primary navigation"></nav>
+
+  <!-- HERO HEADING -->
+  <div class="hero-heading">
+    <h1>
+      <span>Built for Fleets That</span>
+      <span class="grad-text">Can't Afford Downtime</span>
+    </h1>
+  </div>
+
+  <!-- TABS -->
+  <div class="tabs-wrapper">
+    <div class="tabs">
+      <button class="tab-btn active" onclick="switchTab('trucking', this)">Trucking &amp; Logistics</button>
+      <button class="tab-btn" onclick="switchTab('coldchain', this)">Cold Chain</button>
+      <button class="tab-btn" onclick="switchTab('passenger', this)">Passenger Transport</button>
+      <button class="tab-btn" onclick="switchTab('construction', this)">Construction Fleet</button>
+      <button class="tab-btn" onclick="switchTab('rental', this)">Rental Fleet</button>
+    </div>
+  </div>
+
+  <!-- MOBILE-ONLY TAB NAVIGATION -->
+  <div class="tabs-wrapper-mobile">
+    <div class="tabs-mobile">
+      <button class="tab-arrow-mobile prev" onclick="cycleMobileTab(-1)" aria-label="Previous Industry">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <span class="tab-title-mobile" id="mobile-active-tab-title">Trucking &amp; Logistics</span>
+      <button class="tab-arrow-mobile next" onclick="cycleMobileTab(1)" aria-label="Next Industry">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ── 1. TRUCKING & LOGISTICS ── -->
+  <section class="industry-section active" id="tab-trucking">
+    <div class="industry-image">
+      <img src="../assets/images/trucking-logistics.png" alt="Trucking & Logistics">
+    </div>
+    <div class="industry-content">
+      <h2>Trucking &amp; Logistics</h2>
+      <p>Breakdowns in logistics are rarely sudden. Vehicles show signs before they fail, but without clear visibility across the fleet, these signals get missed. That is where costs build up through delays, emergency repairs, and disrupted delivery commitments.</p><br>   
+      <p>DiagnoX gives you that missing visibility. It continuously tracks vehicle health, identifies early issues, and tells your team what needs attention and when. This helps you plan maintenance in advance, avoid unplanned stoppages, and keep deliveries consistent without last minute surprises.</p>
+      <div class="solutions-card">
+        <h3>Key Solutions for Your Operations</h3>
+        <div class="solution-item">
+          <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+          </svg> Predictive Maintenance Alerts
+        </div>
+        <div class="solution-item">
+          <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+          </svg> Fuel Monitoring
+        </div>
+        <div class="solution-item">
+          <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+          </svg> Driver Behaviour Monitoring
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 2. COLD CHAIN ── -->
+  <section class="industry-section" id="tab-coldchain">
+    <div class="industry-image">
+      <img src="../assets/images/cold-chain.png" alt="Cold Chain Operations">
+    </div>
+    <div class="industry-content">
+      <h2>Cold Chain</h2>
+      <p>In cold chain operations, a vehicle issue is not just a delay, it puts the cargo at risk. Failures that go unnoticed can affect temperature control, leading to spoilage, rejected shipments, and compliance issues.</p>
+      <p>DiagnoX helps you stay ahead of that risk. It monitors vehicle health continuously and flags issues early, so corrective action can be taken before cargo is affected. This helps protect every shipment, reduce losses, and maintain consistency across your cold chain operations.</p>
+      <div class="solutions-card">
+        <h3>Key Solutions for Your Operations</h3>
+        <div class="solution-item">
+          <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+          </svg> Vehicle Health Monitoring
+        </div>
+        <div class="solution-item">
+          <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+          </svg> Trip Management System
+        </div>
+        <div class="solution-item">
+          <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+          </svg> GPS Location Tracking
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 3. PASSENGER TRANSPORT ── -->
+  <section class="industry-section" id="tab-passenger">
+    <div class="industry-image">
+      <img src="../assets/images/passenger-transport.png" alt="Passenger Transport Dashboard">
+    </div>
+    <div class="industry-content">
+      <h2>Passenger Transport</h2>
+      <p>In passenger transport, reliability is everything. Vehicles are on the road all day, and even a single breakdown can disrupt schedules and affect passenger trust.</p>
+      <p>DiagnoX helps you maintain that reliability. It monitors vehicle health continuously and flags issues before they turn into breakdowns. This allows your team to act early, keep services running on time, and avoid disruptions that passengers immediately notice.</p>
+      <div class="solutions-card">
+        <h3>Key Solutions for Your Operations</h3>
+        <div class="solution-item">
+          <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+          </svg> Driver Behaviour Monitoring
+        </div>
+        <div class="solution-item">
+          <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+          </svg> Vehicle Health Monitoring
+        </div>
+        <div class="solution-item">
+          <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+          </svg> Trip Management System
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 4. CONSTRUCTION FLEET ── -->
+  <section class="industry-section" id="tab-construction">
+    <div class="industry-image">
+      <img src="../assets/images/construction-fleet.png" alt="Construction Equipment Monitoring">
+    </div>
+    <div class="industry-content">
+      <h2>Construction Fleet</h2>
+      <p>On construction sites, equipment runs under constant stress. Wear builds up faster, and when a machine fails, work stops immediately, impacting timelines and increasing costs.</p>
+      <p>DiagnoX helps you stay ahead of these failures. It tracks equipment health in real conditions and highlights early signs of stress and wear. This allows your team to act in time, reduce downtime, and keep projects moving without unexpected interruptions.</p>
+      <div class="solutions-card">
+        <h3>Key Solutions for Your Operations</h3>
+        <div class="solution-item">
+          <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+          </svg> Fuel Monitoring
+        </div>
+        <div class="solution-item">
+          <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+          </svg> Geo Fencing
+        </div>
+        <div class="solution-item">
+          <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+          </svg> Vehicle Health Monitoring
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 5. RENTAL FLEET ── -->
+  <section class="industry-section" id="tab-rental">
+    <div class="industry-image">
+      <img src="../assets/images/rental-fleet.png" alt="Rental Fleet Management">
+    </div>
+    <div class="industry-content">
+      <h2>Rental Fleet</h2>
+      <p>When vehicles are out on rent, you lose direct visibility into how they are being used. Issues build up silently, and by the time the vehicle returns, the damage is already done.</p>
+      <p>DiagnoX gives you visibility even when the vehicle is not with you. It tracks vehicle health remotely and flags early signs of misuse or wear. This helps you take timely action, reduce unexpected repairs, and keep your fleet in better condition over time.</p>
+      <div class="solutions-card">
+        <h3>Key Solutions for Your Operations</h3>
+        <div class="solution-item">
+          <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+          </svg> GPS Location Tracking
+        </div>
+        <div class="solution-item">
+          <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+          </svg> Geo Fencing
+        </div>
+        <div class="solution-item">
+          <svg class="fqicon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="7" stroke="#00357A" stroke-width="3.5" />
+          </svg> Driver Behaviour Monitoring
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER COMPONENT -->
+  <div id="footer"></div>
+
+  <!-- SCRIPTS -->
+  <script src="../js/main.js?v=5" defer></script>
+  <script src="../js/pages/industries.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,604 @@
+/* Component: Navbar | /css/components/navbar.css */
+
+.navbar-outer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: var(--z-navbar);
+  display: flex;
+  justify-content: center;
+  padding: 14px 80px;
+  pointer-events: none;
+  transition: padding 0.4s;
+}
+
+.navbar {
+  pointer-events: auto;
+  width: 1280px;
+  max-width: 100%;
+  height: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.20);
+  border: 0.2px solid var(--color-grey-900);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: 4px 20px;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: background 0.3s;
+}
+
+.navbar.scrolled {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.nav-logo {
+  width: 161px;
+  height: 91px;
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.nav-logo img {
+  width: 161px;
+  height: 91px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.nav-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-3);
+  width: 113px;
+  font-size: var(--text-base);
+  font-weight: var(--weight-semibold);
+  color: var(--color-grey-900);
+  letter-spacing: -0.48px;
+  line-height: var(--text-lg);
+  border-radius: var(--radius-md);
+  transition: color 0.2s, background 0.2s;
+  font-family: var(--font-primary);
+}
+
+.nav-links a:hover {
+  color: var(--color-primary);
+  background: transparent;
+}
+
+.nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 188px;
+  height: 40px;
+  border: 1px solid var(--color-grey-900);
+  border-radius: var(--radius-7xl);
+  color: var(--color-grey-900);
+  transition: all 0.25s ease;
+  text-decoration: none;
+  flex-shrink: 0;
+  overflow: hidden;
+  background: transparent;
+  padding: 0 var(--space-4);
+  font-family: var(--font-primary);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-base);
+  line-height: var(--text-lg);
+  letter-spacing: -3%;
+  vertical-align: middle;
+}
+
+.nav-btn .arrow-circle {
+  width: var(--z-base);
+  height: 32px;
+  background-color: var(--color-grey-900);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+  opacity: var(--z-base);
+}
+
+.nav-btn .arrow-circle svg {
+  width: 14px;
+  height: 14px;
+  stroke: var(--color-white);
+}
+
+.nav-btn:hover {
+  background: var(--color-accent);
+  border-color: transparent;
+  color: var(--color-white) !important;
+  gap: var(--z-base);
+  padding: var(--z-base);
+}
+
+.nav-btn:hover .arrow-circle {
+  width: 28px;
+  height: 28px;
+  opacity: 1;
+  background-color: var(--color-white);
+  margin-left: var(--space-2);
+  margin-right: -10px;
+}
+
+.nav-btn:hover .arrow-circle svg {
+  stroke: var(--color-black);
+}
+
+/* Hamburger mobile button */
+.hamburger {
+  display: none;
+  position: relative;
+  flex-direction: column;
+  cursor: pointer;
+  z-index: var(--z-dropdown);
+  left: 0;
+  top: 0;
+}
+
+/* Full-screen backdrop — sits behind open mobile menu, closes it on tap */
+.nav-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  /* z-index within .navbar-outer stacking context (z-index:1000).
+     Must be BELOW .mobile-menu (--z-sticky = 200) so menu links stay tappable,
+     but covers the full viewport to block and catch outside taps. */
+  z-index: var(--z-overlay); /* 10 */
+  background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(1px);
+  -webkit-backdrop-filter: blur(1px);
+  pointer-events: none;
+  cursor: pointer;
+}
+
+.nav-backdrop.active {
+  display: block;
+  pointer-events: auto;
+}
+
+.hamburger span {
+  width: 28px;
+  height: 2px;
+  background-color: var(--color-black);
+  margin: 5px 0;
+  transition: 0.3s;
+  border-radius: 2px;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(10px, 10px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: var(--z-base);
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* Mobile responsive menu */
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  align-items: flex-end;
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: var(--shadow-md);
+  border: 0.2px solid var(--color-grey-900);
+  border-radius: var(--radius-md);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+  padding: var(--space-7);
+  padding-right: var(--space-12);
+  gap: var(--space-5);
+  position: absolute;
+  top: 62px;
+  right: 18px;
+  width: auto;
+  min-width: fit-content;
+  box-sizing: border-box;
+  /* Must be above backdrop (--z-overlay = 10) within the same stacking context */
+  z-index: var(--z-sticky); /* 200 */
+  /* Inherit pointer-events: none from .navbar-outer — override explicitly */
+  pointer-events: auto;
+}
+
+.mobile-menu.active {
+  display: flex;
+}
+
+.mobile-menu a {
+  display: block;
+  padding: var(--space-2) 0;
+  text-align: right;
+  /* Ensure links are always tappable regardless of parent inheritance */
+  pointer-events: auto;
+  cursor: pointer;
+  position: relative;
+  z-index: 1;
+}
+
+.mobile-nav-btn {
+  display: inline-block;
+  padding-left: var(--space-7);
+  padding-right: var(--space-7);
+  padding-bottom: var(--space-2);
+  padding-top: var(--space-2);
+  color: var(--color-grey-900);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-sm);
+  border: 1px solid var(--color-black);
+  border-radius: var(--radius-7xl);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+@media (max-width: 1024px) {
+  .navbar-outer {
+    padding: 10px 16px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .nav-btn {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+    top: 0;
+    left: 0;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  nav img {
+    width: 120px;
+    height: 70px;
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+
+  .mobile-menu {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--color-grey-600);
+    box-shadow: var(--shadow-xl);
+    width: calc(100% - 32px);
+    right: 16px;
+    top: 72px;
+    border-radius: var(--radius-md);
+    padding: var(--space-6) var(--space-8);
+    align-items: center;
+    gap: var(--space-6);
+  }
+
+  .mobile-menu a {
+    text-align: center;
+    font-size: var(--text-md);
+    font-weight: var(--weight-semibold);
+    color: var(--color-grey-900);
+    width: 100%;
+    padding: var(--space-3) 0;
+    border-bottom: 1px solid var(--color-grey-300);
+  }
+
+  .mobile-menu a:last-of-type {
+    border-bottom: none;
+  }
+
+  .mobile-nav-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 48px;
+    border: 1px solid var(--color-grey-900);
+    border-radius: var(--radius-7xl);
+    font-size: var(--text-base);
+    background: var(--color-black);
+    color: var(--color-white) !important;
+  }
+}
+
+/* ── Tablet: show CTA pill beside hamburger (768px) ── */
+@media (max-width: 768px) {
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .nav-btn {
+    display: inline-flex;
+    width: auto;
+    white-space: nowrap;
+    height: 36px;
+    font-size: var(--text-sm);
+    padding: 0 16px;
+    border: 1px solid var(--color-grey-900);
+    background: transparent;
+    color: var(--color-grey-900);
+  }
+
+  .nav-btn .arrow-circle {
+    width: 0;
+    height: 26px;
+    opacity: 0;
+    transition: all 0.25s ease;
+  }
+
+  .nav-btn:hover {
+    background: var(--color-accent);
+    border-color: transparent;
+    color: var(--color-white) !important;
+    gap: 8px;
+    padding: 0 12px;
+  }
+
+  .nav-btn:hover .arrow-circle {
+    width: 26px;
+    height: 26px;
+    opacity: 1;
+    background-color: var(--color-white);
+  }
+
+  .nav-btn:hover .arrow-circle svg {
+    stroke: var(--color-black);
+  }
+
+  /* Slightly reduce hamburger bars so logo + CTA + hamburger all fit */
+  .hamburger span {
+    width: 22px;
+    height: 2px;
+    margin: 4px 0;
+  }
+}
+
+/* ── MOBILE ONLY: Figma pixel-perfect navbar (max-width: 767px) ──
+ *
+ *  Figma spec – Nav Bar Container:
+ *    Margin:   Top 12px  |  Left 16px  |  Right 16px
+ *    Height:   39.1px
+ *    Padding:  Top 4px  |  Right 12px  |  Bottom 4px  |  Left 12px
+ *    Radius:   8px
+ *    Border:   0.2px solid rgba(255,255,255,0.2)
+ *    Layout:   flex, row, justify-content:space-between, align-items:center
+ *    Content:  Logo (left)  +  Hamburger (right)  — NO CTA button
+ *
+ *  Figma spec – Logo:
+ *    Width:    92.74px
+ *    Height:   52.42px
+ *    object-fit: contain
+ */
+@media (max-width: 767px) {
+  /* Outer header container positioning */
+  .navbar-outer {
+    padding: 0 16px;
+    position: fixed;
+    top: 16px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 39px;
+    display: flex;
+    justify-content: center;
+    pointer-events: none;
+    box-sizing: border-box;
+    z-index: 9999;
+  }
+
+  /* Inner floating navbar pill */
+  .navbar {
+    pointer-events: auto;
+    width: 100%;
+    max-width: 359px;
+    height: 39px;
+    min-height: 39px;
+    padding: 4px 12px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    border: 0.2px solid rgba(13, 13, 13, 0.15);
+    background: rgba(255, 255, 255, 0.20);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03), 0 1px 3px rgba(0, 0, 0, 0.02);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    overflow: visible;
+    gap: 0;
+  }
+
+  /* Logo specifications */
+  .nav-logo {
+    width: 92px;
+    height: 52px;
+    margin: 0;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  .nav-logo img {
+    width: 92px;
+    height: 52px;
+    object-fit: contain;
+    display: block;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Hidden desktop actions on mobile */
+  .nav-links,
+  .nav-btn,
+  .nav-actions .nav-btn {
+    display: none !important;
+  }
+
+  /* Hamburger touch target & positioning */
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    width: 28px;
+    height: 20px;
+    padding: 0;
+    box-sizing: border-box !important;
+    margin: 0;
+    flex-shrink: 0;
+    position: relative;
+    cursor: pointer;
+    z-index: var(--z-dropdown);
+  }
+
+  .hamburger span {
+    width: 16px;
+    height: 2px;
+    background-color: var(--color-black);
+    border-radius: 2px;
+    margin: 0;
+    transition: transform 300ms ease, opacity 300ms ease;
+  }
+
+  /* Active hamburger state (Perfect rotation cross) */
+  .hamburger.active span:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+  }
+
+  .hamburger.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .hamburger.active span:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
+  }
+
+  /* Dropdown mobile menu positioning alignment */
+  .mobile-menu {
+    position: absolute;
+    top: 47px; /* 39px navbar height + 8px spacing */
+    left: 16px;
+    right: 16px;
+    width: calc(100% - 32px);
+    max-width: 359px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    z-index: var(--z-sticky);
+    pointer-events: auto;
+  }
+
+  /* Backdrop wrapper full-screen expansion */
+  .nav-backdrop {
+    position: fixed;
+    top: -16px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 100vh;
+    width: 100vw;
+    z-index: var(--z-overlay);
+  }
+}
+
+
+
+/* ══════════════════════════════════════
+   TABLET BREAKPOINT: NAVIGATION (768px - 1024px)
+   ══════════════════════════════════════ */
+@media (min-width: 768px) and (max-width: 1024px) {
+  /* Tap targets for all navbar buttons */
+  .nav-btn {
+    min-height: 44px;
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    width: auto;
+  }
+
+  .hamburger {
+    min-width: 44px;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+@media (min-width: 900px) and (max-width: 1024px) {
+  .navbar-outer {
+    padding: 10px 24px;
+  }
+
+  .navbar {
+    width: 100%;
+    max-width: 100%;
+    padding: 4px 16px;
+    height: 62px;
+  }
+
+  .nav-logo {
+    width: 120px;
+    height: 70px;
+    margin-top: 0;
+  }
+
+  .nav-logo img {
+    width: 120px;
+    height: 70px;
+  }
+
+  .nav-links {
+    display: flex !important; /* Override display: none from max-width: 1024px */
+    gap: 4px;
+    align-items: center;
+  }
+
+  .nav-links a {
+    width: auto;
+    padding: 8px 12px;
+    font-size: 14px; /* Minimum font size restriction */
+  }
+
+  .nav-btn {
+    display: inline-flex !important; /* Override display: none from max-width: 1024px */
+    width: auto;
+    white-space: nowrap;
+    padding: 0 16px;
+    font-size: 14px;
+  }
+
+  .hamburger {
+    display: none !important; /* Hide mobile hamburger in compact row range */
+  }
+
+  .mobile-menu {
+    display: none !important;
+  }
+}
+

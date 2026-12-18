@@ -1,0 +1,549 @@
+/* Page: Industries | /css/pages/industries.css */
+
+/* ── HERO HEADING ── */
+.hero-heading {
+  text-align: center;
+  padding: 160px 60px 60px;
+  margin-top: 60px;
+}
+
+.hero-heading h1 {
+  font-family: var(--font-secondary);
+  font-size: var(--text-7xl);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-tight);
+  letter-spacing: -3.84px;
+  color: var(--color-black);
+}
+
+.hero-heading h1 span {
+  display: block;
+}
+
+.hero-heading h1 .grad-text {
+  background: var(--color-accent);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+/* ── TABS ── */
+.tabs-wrapper {
+  padding: 0 60px 50px;
+  z-index: var(--z-overlay);
+  padding-top: 12px;
+  display: flex;
+  justify-content: center;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  background: var(--color-grey-400);
+  border-radius: 50px;
+  padding: 8px;
+  width: fit-content;
+  box-shadow: var(--shadow-sm);
+}
+
+.tab-btn {
+  padding: 12px 32px;
+  border-radius: 50px;
+  border: none;
+  background: transparent;
+  font-family: var(--font-primary);
+  font-size: var(--text-tab);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: var(--transition-base);
+  white-space: nowrap;
+}
+
+.tab-btn.active {
+  background: var(--color-accent);
+  color: var(--color-white);
+}
+
+.tab-btn:hover:not(.active) {
+  background: rgba(0, 0, 0, 0.05);
+  color: var(--color-black);
+}
+
+.tabs-wrapper-mobile {
+  display: none;
+}
+
+/* ── INDUSTRY SECTION ── */
+.industry-section {
+  display: none;
+  padding: 80px var(--space-18);
+  max-width: 1440px;
+  margin: var(--z-base) auto;
+}
+
+.industry-section.active {
+  display: flex;
+  gap: 100px;
+  align-items: center;
+}
+
+/* ── IMAGE AREA ── */
+.industry-image {
+  flex: 1;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  height: 600px;
+  background: var(--color-grey-400);
+  border: 1px solid var(--color-grey-900);
+  box-shadow: var(--shadow-lg);
+}
+
+.industry-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ── CONTENT ── */
+.industry-content {
+  flex: 1;
+}
+
+.industry-content h2 {
+  font-family: var(--font-secondary);
+  font-size: var(--text-5xl);
+  font-weight: var(--weight-bold);
+  margin-bottom: 24px;
+  letter-spacing: -1.92px;
+  color: var(--color-black);
+}
+
+.industry-content p {
+  font-family: var(--font-primary);
+  font-weight: var(--weight-regular);
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  letter-spacing: -3%;
+  color: rgba(117, 117, 117, 1);
+}
+
+/* ── KEY SOLUTIONS CARD ── */
+.solutions-card {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  margin-top: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+}
+
+.solutions-card h3 {
+  font-size: var(--text-base);
+  font-weight: var(--weight-bold);
+  margin-bottom: 24px;
+  color: var(--color-black);
+  letter-spacing: -0.48px;
+}
+
+.solution-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 8px;
+  font-size: var(--text-base);
+  font-weight: var(--weight-regular);
+  color: rgba(117, 117, 117, 1) !important;
+}
+
+.solution-item:last-child {
+  margin-bottom: var(--z-base);
+}
+
+.radio-icon {
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--color-grey-900);
+  border-radius: 50%;
+  flex-shrink: 0;
+  position: relative;
+  background: var(--color-white);
+}
+
+.radio-icon::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #007AFF;
+}
+
+.fqicon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+  .hero-heading {
+    padding: 120px 24px 40px;
+    margin-top: 40px;
+  }
+
+  .hero-heading h1 {
+    font-size: var(--text-5xl);
+    line-height: 54px;
+    letter-spacing: -2px;
+  }
+
+  .tabs-wrapper {
+    padding: 0 24px 40px;
+  }
+
+  .industry-section.active {
+    flex-direction: column;
+    gap: 40px;
+    padding: 60px 24px;
+  }
+
+  .industry-image {
+    height: 400px;
+    width: 100%;
+  }
+
+  .tabs {
+    flex-wrap: wrap;
+    border-radius: 24px;
+    justify-content: center;
+  }
+
+  .tab-btn {
+    font-size: var(--text-sm);
+    padding: 10px 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-heading {
+    padding: 90px 16px 28px;
+  }
+
+  .hero-heading h1 {
+    font-size: 28px;
+    line-height: 36px;
+    letter-spacing: -1.2px;
+  }
+
+  .tabs-wrapper {
+    display: none !important;
+  }
+
+  .tabs-wrapper-mobile {
+    display: flex;
+    justify-content: center;
+    padding: 0 16px 28px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* ── MOBILE CAPSULE: Figma-matched styling ── */
+  .tabs-mobile {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    border-radius: 50px;
+    padding: 6px 8px;
+    width: 100%;
+    max-width: 380px;
+    border: 1.5px solid #dce8f8;
+    box-shadow: 0 2px 12px rgba(0, 71, 171, 0.10), 0 1px 3px rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+    min-height: 52px;
+  }
+
+  /* Arrow buttons – Figma grey outline chevrons (no blue fill) */
+  .tab-arrow-mobile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    color: #B5B5B5;
+    transition: background-color 0.18s ease, color 0.18s ease, transform 0.15s ease;
+    flex-shrink: 0;
+    padding: 0;
+  }
+
+  .tab-arrow-mobile svg {
+    width: 18px;
+    height: 18px;
+    stroke: #B5B5B5;
+    fill: none;
+    display: block;
+  }
+
+  .tab-arrow-mobile:hover {
+    background: rgba(0, 0, 0, 0.05);
+    color: #999999;
+  }
+
+  .tab-arrow-mobile:hover svg {
+    stroke: #999999;
+  }
+
+  .tab-arrow-mobile:active {
+    background: rgba(0, 0, 0, 0.09);
+    transform: scale(0.93);
+  }
+
+  /* Title text: gradient blue, Inter Semibold, centered */
+  .tab-title-mobile {
+    font-family: var(--font-primary);
+    font-size: 15px;
+    font-weight: var(--weight-semibold);
+    line-height: 1.3;
+    letter-spacing: -0.3px;
+    text-align: center;
+    flex-grow: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding: 0 10px;
+    /* Gradient blue text matching --color-accent */
+    background: linear-gradient(-72.8deg, #00255d 0.57%, #006bd5 14.31%, #000d57 95.49%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    /* Fade animation on title change */
+    animation: tabTitleFadeIn 0.28s ease both;
+  }
+
+  @keyframes tabTitleFadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .industry-section.active {
+    padding: 32px 16px;
+    gap: 28px;
+  }
+
+  .industry-image {
+    height: 240px;
+  }
+
+  .industry-content h2 {
+    font-size: 26px;
+    line-height: 32px;
+    margin-bottom: 14px;
+  }
+
+  .solutions-card {
+    padding: 20px 16px;
+    margin-top: 24px;
+  }
+}
+
+/* ══════════════════════════════════════
+   TABLET BREAKPOINT: INDUSTRIES (768px - 1024px)
+   ══════════════════════════════════════ */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .hero-heading {
+    padding: 120px 24px 40px !important;
+    margin-top: 40px !important;
+  }
+
+  .hero-heading h1 {
+    font-family: Sora;
+    font-weight: 700;
+    font-size: 42px;
+    line-height: 45px;
+    letter-spacing: -4%;
+    text-align: center;
+    width: 100%;
+    max-width: 564px;
+    margin: 0 auto;
+    opacity: 1;
+    color: #000000;
+    -webkit-text-fill-color: #000000;
+  }
+
+  .hero-heading h1 .grad-text {
+    color: #000000;
+    -webkit-text-fill-color: #000000;
+  }
+
+  .tabs-wrapper {
+    padding: 0 24px 40px !important;
+  }
+
+  /* Single Column Stacked Layout on Tablet */
+  .industry-section.active {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    max-width: 680px;
+    margin: 0 auto;
+    gap: 28px !important;
+    padding: 32px 24px !important;
+    margin-bottom:100px;
+  }
+
+  /* Responsive visual container */
+  .industry-image {
+    width: 100% !important;
+    height: 380px !important;
+    aspect-ratio: auto !important;
+    max-width: 100% !important;
+    border-radius: 20px !important;
+    overflow: hidden !important;
+  }
+
+  .industry-content {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* Hide redundant title on tablet since active tab pill above shows title */
+  .industry-content h2 {
+    display: none !important;
+  }
+
+  .industry-content p {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+  }
+
+  .solutions-card {
+    padding: 24px !important;
+    margin-top: 24px !important;
+    border-radius: 16px !important;
+  }
+
+  .solutions-card h3 {
+    font-size: 15px !important;
+    margin-bottom: 16px !important;
+  }
+
+  .solution-item {
+    font-size: 14px !important;
+    gap: 12px !important;
+    margin-bottom: 8px !important;
+  }
+
+  .radio-icon {
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+  .radio-icon::after {
+    width: 8px !important;
+    height: 8px !important;
+  }
+
+  /* ── Tablet Carousel Tab Pill Navigation ── */
+  .tabs-wrapper {
+    display: none !important;
+  }
+
+  .tabs-wrapper-mobile {
+    display: flex !important;
+    justify-content: center;
+    padding: 0 24px 40px !important;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .tabs-mobile {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    padding: 12px 24px;
+    opacity: 1;
+    border-radius: 50px;
+    border: 1.5px solid #dce8f8;
+    box-shadow: 0 2px 12px rgba(0, 71, 171, 0.10), 0 1px 3px rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+    min-height: 52px;
+  }
+
+  .tab-title-mobile {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    opacity: 1;
+    font-family: var(--font-secondary);
+    font-weight: 700;
+    font-size: clamp(1.2rem, 3vw, 2.25rem);
+    line-height: 40px;
+    letter-spacing: -4%;
+    text-align: center;
+    background: linear-gradient(273.85deg, #00255D -0.57%, #006BD5 14.31%, #000D57 95.49%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Arrow buttons for Tablet */
+  .tab-arrow-mobile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    color: #006bd5;
+    transition: background-color 0.18s ease, color 0.18s ease, transform 0.15s ease;
+    flex-shrink: 0;
+    text-align: center;
+    padding: 0;
+  }
+
+  .tab-arrow-mobile svg {
+    width: 40px;
+    height: 40px;
+    stroke: #006bd5;
+    display: block;
+  }
+
+  .tab-arrow-mobile:hover {
+    background: rgba(0, 71, 171, 0.07);
+    color: #0047ab;
+  }
+
+  .tab-arrow-mobile:hover svg {
+    stroke: #0047ab;
+  }
+
+  .tab-arrow-mobile:active {
+    background: rgba(0, 71, 171, 0.13);
+    transform: scale(0.93);
+  }
+}
+

@@ -1,0 +1,9 @@
+# Temporary / scratch files
+scratch/
+
+# Editor settings
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
